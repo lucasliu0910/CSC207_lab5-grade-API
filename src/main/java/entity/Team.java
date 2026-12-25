@@ -29,6 +29,8 @@ public class Team {
         return name;
     }
 
+    public int getAmount() { return this.members.length; }
+
     /**
      * Returns the members of the team.
      * @return the members of the team.
